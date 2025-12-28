@@ -1,0 +1,23 @@
+{
+  "welcome.text": "Welcome to",
+  "agree.text": "Agree",
+  "agreement": "Read our <privacy>Privacy Policy</privacy> Tap \"Agree\" to accept <terms>Terms of Service</terms> and continue",
+  "login.text": "Login",
+  "register.text": "Register",
+  "enter-mobile.input.title": "Enter your mobile number", 
+  "enter-password.input.title": "Enter your password",
+  "phone-number-validation.text": "Phone number is not valid",
+  "password-validation.text": "Password is not entered",
+  "forgot-password.text": "Forgot password",
+  "password.text": "Password",
+  "dont-have-account": "Don't have an account? <signup>Sign Up</signup>",
+  "request-phone-verification.sign-up": "Request Code",
+  "verify-phone-number.sign-up": "Verify Code",
+  "otp.input.text": "Input one time passowrd",
+  "navigation.tabs.home": "Home",
+  "navigation.tabs.search": "Search",
+  "navigation.tabs.offers": "Offers",
+  "navigation.tabs.info": "Info",
+  "hello_name": "Hello {{name}}!"
+}
+  

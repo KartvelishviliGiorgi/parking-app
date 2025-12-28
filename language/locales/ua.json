@@ -1,0 +1,22 @@
+{
+  "welcome.text": "Ласкаво просимо до",
+  "agree.text": "Погоджуюсь",
+  "agreement": "Прочитайте нашу <privacy>Політику конфіденційності</privacy>. Натисніть \"Погоджуюсь\", щоб прийняти <terms>Умови надання послуг</terms> і продовжити",
+  "login.text": "Увійти",
+  "register.text": "Зареєструватися",
+  "enter-mobile.input.title": "Введіть ваш мобільний номер", 
+  "enter-password.input.title": "Введіть ваш пароль",
+  "phone-number-validation.text": "Невірний номер телефону",
+  "password-validation.text": "Пароль не введено",
+  "forgot-password.text": "Забули пароль",
+  "password.text": "Пароль",
+  "dont-have-account": "Немає облікового запису? <signup>Зареєструйтесь</signup>",
+  "request-phone-verification.sign-up": "შემდეგი",
+  "verify-phone-number.sign-up": "დადასტურება",
+  "otp.input.text": "Input one time passowrd",
+  "navigation.tabs.home": "Головна",
+  "navigation.tabs.search": "Пошук",
+  "navigation.tabs.offers": "Пропозиції",
+  "navigation.tabs.info": "Інформація",
+  "hello_name": "Привіт {{name}}!"
+}

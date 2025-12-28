@@ -1,0 +1,23 @@
+{
+  "welcome.text": "კეთილი იყოს თქვენი მობრძანება",
+  "agree.text": "თანხმობა",
+  "agreement": "გთხოვთ გაეცნოთ ჩვენს <privacy>პირად პოლიტიკას</privacy> დააჭირეთ \"თანხმობა\" რომ დათანხმდეთ <terms>სერვისის პირობებს</terms> და გააგრძელოთ",
+  "login.text": "ავტორიზაცია",
+  "register.text": "რეგისტრაცია",
+  "enter-mobile.input.title": "თქვენი მობილურის ნომერი", 
+  "enter-password.input.title": "თქვენი პაროლი",
+  "phone-number-validation.text": "მობილურის ნომერი არასწორია",
+  "password-validation.text": "პაროლი არ არის შეყვანილი",
+  "forgot-password.text": "დაგავიწყდა პაროლი",
+  "password.text": "პაროლი",
+  "dont-have-account": "არ ხართ დარეგისტრირებული? <signup>რეგისტრაცია</signup>",
+  "request-phone-verification.sign-up": "შემდეგი",
+  "verify-phone-number.sign-up": "დადასტურება",
+  "otp.input.text": "ერთჯერადი კოდი",
+  "navigation.tabs.home": "მთავარი",
+  "navigation.tabs.search": "ძიება",
+  "navigation.tabs.offers": "შეთავაზებები",
+  "navigation.tabs.info": "ინფორმაცია",
+  "hello_name": "გამარჯობა {{name}}!"
+}
+  
